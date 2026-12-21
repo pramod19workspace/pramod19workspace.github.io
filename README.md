@@ -1,23 +1,23 @@
 # pramod19workspace.github.io
 
-This is my portfolio website: https://pramod19workspace.github.io/
+My portfolio website: https://pramod19workspace.github.io/
 
-I'm learning DevOps and I put my projects, skills and roadmap here as I go. The practice work itself is in my [devops-learning](https://github.com/pramod19workspace/devops-learning) repo.
+I'm learning DevOps. The site shows what I know so far and what I'm learning next. My practice work is in the [devops-learning](https://github.com/pramod19workspace/devops-learning) repo.
 
-## How it's built
+## What it's made with
 
-Just plain HTML and CSS, plus a tiny bit of JavaScript for the dark/light button. No build step, nothing to install. It runs on GitHub Pages.
+Plain HTML and CSS, and a bit of JavaScript for the dark and light button. There is nothing to install or build. It runs on GitHub Pages.
 
-The theme follows your device setting by default, and if you click the button it remembers what you picked.
+The theme follows your device setting. If you press the button, it remembers your choice.
 
 ## Files
 
-- `index.html` has the page content
-- `assets/style.css` has the styles and both themes
-- `assets/main.js` is the dark/light toggle
-- `assets/favicon.svg` is the icon
+- `index.html`: the page
+- `assets/style.css`: the styles
+- `assets/main.js`: the dark and light button
+- `assets/favicon.svg`: the icon
 
-## Run it on my machine
+## Run it locally
 
 ```bash
 git clone https://github.com/pramod19workspace/pramod19workspace.github.io.git
@@ -27,6 +27,6 @@ python3 -m http.server 8000
 
 Then open http://localhost:8000 in the browser.
 
-## How I change things
+## Changing the site
 
-I don't edit `main` directly, because that's the live site. I make a branch, change the files, check it locally, open a pull request and merge it once I'm happy. GitHub Pages then updates the site in a minute or two.
+`main` is the live site, so I don't edit it directly. I make a branch, change the files, check them locally and open a pull request. When I merge it, the site updates in a minute or two.
