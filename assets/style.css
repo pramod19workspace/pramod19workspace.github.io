@@ -126,6 +126,7 @@ code {
 .kicker { font-family: var(--mono); color: var(--muted); margin-bottom: 1rem; }
 .hero h1 { font-size: clamp(2rem, 5.2vw, 3.2rem); letter-spacing: -0.02em; font-weight: 700; }
 .lead { margin-top: 1.25rem; max-width: 62ch; font-size: 1.1rem; color: var(--muted); }
+.now-line { margin-top: 1.5rem; font: .95rem var(--mono); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
 
 .btn {
@@ -245,19 +246,6 @@ code {
 .roadmap p { color: var(--muted); font-size: .93rem; margin-top: .15rem; }
 .roadmap .tag { margin-top: .2rem; }
 
-/* Learning log */
-.log { list-style: none; margin: 0; padding: 0; display: grid; gap: 1rem; }
-.log li {
-  display: grid; grid-template-columns: 7.5rem 1fr; gap: 1rem;
-  padding: 1rem 1.2rem;
-  background: var(--bg-elev);
-  border: 1px solid var(--border);
-  border-radius: var(--radius);
-}
-.log time { font: .85rem/1.9 var(--mono); color: var(--accent); }
-.log h3 { font-size: 1rem; }
-.log p { color: var(--muted); font-size: .94rem; margin-top: .2rem; }
-
 /* Contact */
 .contact { list-style: none; margin: 0; padding: 0; display: grid; gap: .6rem; max-width: 560px; }
 .contact a {
@@ -289,7 +277,6 @@ code {
   .status-grid > div:nth-last-child(2) { border-bottom: 1px solid var(--border); }
   .roadmap li { grid-template-columns: 2.2rem 1fr; }
   .roadmap .tag { grid-column: 2; justify-self: start; }
-  .log li { grid-template-columns: 1fr; gap: .3rem; }
   .contact a { flex-direction: column; gap: .15rem; }
   .c-val { text-align: left; }
 }
